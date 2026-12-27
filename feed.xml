@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Zalas - Rośliny Wodne - Rośliny Akwariowe - Rośliny Stawowe</title>
-    <link href="https://slawomir-zalas.github.com/zalas.net/feed.xml" rel="self" />
-    <link href="https://slawomir-zalas.github.com/zalas.net" />
+    <link href="https://slawomir-zalas.github.io/zalas.net/feed.xml" rel="self" />
+    <link href="https://slawomir-zalas.github.io/zalas.net" />
     <updated>2026-12-27T13:14:06+01:00</updated>
     <author>
         <name>Sławomir Zalas</name>
     </author>
-    <id>https://slawomir-zalas.github.com/zalas.net</id>
+    <id>https://slawomir-zalas.github.io/zalas.net</id>
 
     <entry>
         <title>Crinum thaianum, czyli Krynia tajlandzka (cebula)</title>
         <author>
             <name>Sławomir Zalas</name>
         </author>
-        <link href="https://slawomir-zalas.github.com/zalas.net/crinum-thaianum-czyli-krynia-tajlandzka-cebula.html"/>
-        <id>https://slawomir-zalas.github.com/zalas.net/crinum-thaianum-czyli-krynia-tajlandzka-cebula.html</id>
+        <link href="https://slawomir-zalas.github.io/zalas.net/crinum-thaianum-czyli-krynia-tajlandzka-cebula.html"/>
+        <id>https://slawomir-zalas.github.io/zalas.net/crinum-thaianum-czyli-krynia-tajlandzka-cebula.html</id>
             <category term="cebula"/>
 
         <updated>2009-08-01T10:34:32+02:00</updated>
@@ -26,7 +26,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                <figure class="post__image post__image--left"><em><a href="https://zalas.net/pl/wp-content/uploads/2009/08/crinum-thaianum.jpg"><img loading="lazy"  title="Crinum Thaianum - Krynia Tajlandzka" src="https://slawomir-zalas.github.com/zalas.net/media/posts/1/crinum-thaianum-400x300.jpg" alt="Crinum Thaianum - Krynia Tajlandzka" width="400" height="300" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-xs.jpg 640w ,https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-sm.jpg 768w ,https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-md.jpg 1024w ,https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-lg.jpg 1366w ,https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-xl.jpg 1600w ,https://slawomir-zalas.github.com/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-2xl.jpg 1920w"></figure></a>Crinum thaianum</em>, czyli Krynia tajlandzka jest często spotykana w naszych akwariach. Jej liście mogą osiągnąć nawet 300 cm, szczególnie ładnie prezentuje się w dużych akwariach np. z paletkami. Nie ma wymagań co do temperatury, ph, twardości i oświetlenia. Doskonale znosi wysokie jak i niskie temperatury wody!  Rośnie nawet w nieoświetlonych zbiornikach.</p>
+                <figure class="post__image post__image--left"><em><a href="https://zalas.net/pl/wp-content/uploads/2009/08/crinum-thaianum.jpg"><img loading="lazy"  title="Crinum Thaianum - Krynia Tajlandzka" src="https://slawomir-zalas.github.io/zalas.net/media/posts/1/crinum-thaianum-400x300.jpg" alt="Crinum Thaianum - Krynia Tajlandzka" width="400" height="300" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-xs.jpg 640w ,https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-sm.jpg 768w ,https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-md.jpg 1024w ,https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-lg.jpg 1366w ,https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-xl.jpg 1600w ,https://slawomir-zalas.github.io/zalas.net/media/posts/1/responsive/crinum-thaianum-400x300-2xl.jpg 1920w"></figure></a>Crinum thaianum</em>, czyli Krynia tajlandzka jest często spotykana w naszych akwariach. Jej liście mogą osiągnąć nawet 300 cm, szczególnie ładnie prezentuje się w dużych akwariach np. z paletkami. Nie ma wymagań co do temperatury, ph, twardości i oświetlenia. Doskonale znosi wysokie jak i niskie temperatury wody!  Rośnie nawet w nieoświetlonych zbiornikach.</p>
 <p> </p>
             ]]>
         </content>
