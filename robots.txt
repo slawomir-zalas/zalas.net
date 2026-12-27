@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://slawomir-zalas.github.com/zalas.net/sitemap.xml
